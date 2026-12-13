@@ -1,0 +1,2 @@
+.dash-search{border:1px solid var(--line);background:#fff;border-radius:3px;padding:10px 12px;font-size:10px;min-width:210px;outline:none}.dash-search:focus{border-color:#8cae99}.text-delete{border:0;background:transparent;color:#9b6a5c;font-size:10px}.text-delete:hover{color:#bc4738}.dash-form-grid .span-two{grid-column:span 2}@media(max-width:720px){.dash-search{width:100%}}
+.catalog-search{width:100%;border:1px solid var(--line);background:#fff;border-radius:3px;padding:9px 11px;font-size:10px;outline:none;margin:0 0 10px}.catalog-search:focus{border-color:#8cae99}
