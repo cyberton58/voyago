@@ -32,7 +32,7 @@ Flight prices are per traveler. Destination daily costs represent the combined p
 
 ## PostgreSQL and deployment
 
-Set `DATABASE_URL`, `SECRET_KEY`, `DEBUG=False`, and `ALLOWED_HOSTS` in the hosting environment. Run `py manage.py migrate --run-syncdb`, `py manage.py collectstatic --noinput`, and serve the project with `gunicorn voyago.wsgi:application`. WhiteNoise serves collected static assets. Configure HTTPS and platform-specific health checks, backups, and database credentials in the hosting provider. Never commit `.env` or production secrets.
+This repository includes a Render Blueprint (`render.yaml`) for a Django web service and PostgreSQL database. In Render, create a Blueprint Instance from this repository and apply the `voyago` service/database. The build script installs dependencies, collects static files, applies migrations, and seeds destinations. Render generates `SECRET_KEY` and supplies `DATABASE_URL`; the app trusts its assigned Render hostname for hosts and CSRF. WhiteNoise serves collected static assets. Never commit `.env` or production secrets.
 
 ## Project layout
 
