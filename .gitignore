@@ -225,6 +225,7 @@ __marimo__/
 !.env.example
 *.sqlite3
 /staticfiles/
+irn_math/staticfiles/
 media/
 outputs/
 work/
