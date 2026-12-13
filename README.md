@@ -11,7 +11,7 @@ Set-Location "$HOME\Documents\Codex\2026-12-12\hello"
 py -m venv .venv
 .\.venv\Scripts\python.exe -m pip install -r requirements.txt
 Copy-Item .env.example .env
-.\.venv\Scripts\python.exe manage.py migrate --run-syncdb
+.\.venv\Scripts\python.exe manage.py migrate
 .\.venv\Scripts\python.exe manage.py seed_destinations
 .\.venv\Scripts\python.exe manage.py runserver
 ```
